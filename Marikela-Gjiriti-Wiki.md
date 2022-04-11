@@ -1,6 +1,6 @@
 # Week3
 * We were introduced to GitHub and the leader added us in the repository.
-* We decided to create a "Project Management System".
+* We decided to create a "Project Management System" Web Application.
 * Further research was done to create a basic idea of the software we are going to create.
 * Together with the team we discussed about details regarding the general structure of the application.
 * The name of the Application was decided : **PSI**.
