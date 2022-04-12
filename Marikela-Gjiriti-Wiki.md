@@ -13,4 +13,4 @@
 * We created a WhatsApp group to talk about meetings.
 
 # Week1
-
+* Group division.
