@@ -1,3 +1,16 @@
+# Week 5
+* During this week I worked with the part of the requirements that I was assigned.
+* I did the executive summary that includes - Project Overview & Purpose and Scope of this Specification.
+* I also helped Erta with some tasks of the Product / Service Description - Product Context & User Characteristics.
+* I also updated the README file with a general description of our application.
+
+# Week 4
+* During this week we drew some sketches for different features that were discussed to be included in the project.
+* We finished the sketches for the main features to give a brief idea of the project , the login and register page, and also all the features of the leader side.
+* We decided that the application will have two level authentication : User and Admin , and also proposed different features for each.
+* We divided the requirements into groups. 
+
+
 # Week3
 * We were introduced to GitHub and the leader added us in the repository.
 * We decided to create a "Project Management System" Web Application.
