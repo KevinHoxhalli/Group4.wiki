@@ -9,14 +9,18 @@ PSI Project Management System
 4. Talked about the issues that I may have during the work with the group.
 
 
-**## -Week 4**
+## -Week 4
+***
+
 1. Drew the sketches of the project properly.
 2. Decided how many level authentication we will have.(only 2 -user, admin)
 3. We discussed about the details and also finished the leader side.
 4. We also separated the whole work in sections for each member.
 
 
-**## -Week 3**
+## -Week 3
+
+***
 1. The topic selection about the project. (Project Management System)
 2. We decided to call the project PSI.
 3. Also in the meeting we discussed about the features that this project will have.
@@ -24,7 +28,9 @@ PSI Project Management System
 5. Joined GITHUB.
 
 
-**## -Week 2**
+## -Week 2
+***
+
 1. Our first group meeting.
 2. We also choose our group leader.
 3. Shared some ideas with each other about the project.
@@ -32,5 +38,7 @@ PSI Project Management System
 5. Made a WhatsApp group.
 
 
-**## -Week 1**
+## -Week 1
+***
+
 1. Group division.
