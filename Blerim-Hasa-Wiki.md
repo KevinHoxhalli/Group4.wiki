@@ -22,3 +22,10 @@
 * Worked an the user features and also the Admin features on how it will be fronted.
 * We separated the work into small groups.
 
+# Week 5
+* This week I worked with Erisa on the Non-Functional requirements as we were assigned by the leader.
+* We did together 10 subtopics so we split the work and helped each other when needed.
+* We also did Domain requirements.
+* We communicated with the leader for some issues on how the documentation will be shown (format).
+
+
