@@ -15,5 +15,10 @@
 * We named our application PSI.
 * We also discussed about some features and details about the application.
 
-
+# Week 4
+* This week we drew some sketches of the project
+* Decided how many level authentication we will have.
+* We finished the leader side and discussed some details.
+* Worked an the user features and also the Admin features on how it will be fronted.
+* We separated the work into small groups.
 
