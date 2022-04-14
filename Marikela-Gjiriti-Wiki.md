@@ -1,6 +1,6 @@
 # Week 5
 * During this week I worked with the part of the requirements that I was assigned.
-* I did the executive summary that includes - Project Overview & Purpose and Scope of this Specification.
+* I did the Executive Summary that includes - Project Overview & Purpose and Scope of this Specification.
 * I also helped Erta with some tasks of the Product / Service Description - Product Context & User Characteristics.
 * I also updated the README file with a general description of our application.
 
