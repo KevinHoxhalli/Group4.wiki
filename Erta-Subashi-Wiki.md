@@ -1,6 +1,8 @@
 PSI Project Management System
 
-**## -Week 5**
+## -Week 5
+***
+
 1. This week I worked with the part that I was assigned.
 2. I was working about assumptions, the constraints and also dependencies.
 3. I worked with Marikela, and she helped me about this.
