@@ -1,0 +1,29 @@
+## Week 1
+1. Group division.
+
+## Week 2
+1. We made our first group meeting.
+2. Set the leader of the group.
+3. Discussed about our roles on this project.
+4. Suggested different project ideas.
+5. Create a WhatsApp group.
+
+## Week 3
+1. We selected the topic for our project :" Project Management System".
+2. Project name will be "PSI" named after the Greek letter psi which will be our logo as well.
+3. We discussed  about the features that our project will provide.
+4. Joined the GitHub.
+5. Discussed about the working place and working hours that we will be spending on the project.
+
+## Week 4
+1. Draw the sketches of the project.
+2. We finished the leader side till the end even discussed about the details.
+3. Worked a bit on user and Admin features and how it will be the frontend.
+4. We separated the work into small groups. 
+
+## Week 5
+1. Me and Blerim handled the Non-Functional requirements.
+2. We also did the Domain requirement.
+3. There was 10 subtopics to do so we split the work in half but helped each other when we needed.
+4. We also communicated with Kevin for some issues detected while working on the requirement , so our project will end up being efficient and usable.   
+
