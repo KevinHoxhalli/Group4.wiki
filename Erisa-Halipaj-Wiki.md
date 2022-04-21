@@ -27,3 +27,8 @@
 3. There was 10 subtopics to do so we split the work in half but helped each other when we needed.
 4. We also communicated with Kevin for some issues detected while working on the requirement , so our project will end up being efficient and usable.   
 
+## Week 6
+1. We worked on non-functional requirements(added some things and made some changes).
+2. Worked on four use cases that I was assigned.
+3. Draw some sketches for user and admin.
+ 
