@@ -1,3 +1,8 @@
+# Week 6
+* This week I did some changes and corrections to the non-functional requirements.
+* I did 4 Used Cases as I was assigned by the leader.
+* We did more sketches on the admin side, collectively at the group meeting.
+* I started working a little bit on coding.
 
 # Week 5
 * This week I worked with Erisa on the Non-Functional requirements as we were assigned by the leader.
