@@ -1,3 +1,11 @@
+# Week 6
+* During this week I worked with the part of the use cases that I was assigned , respectively : 
+1. PMS_21 – Announcement Comment 
+2. PMS_22 – Chatbox
+3. PMS_23 – Task Completion Time
+4. PMS_24 – Report 
+* Together with the team we drew some sketches for simple user and admin.
+
 # Week 5
 * During this week I worked with the part of the requirements that I was assigned.
 * I did the Executive Summary that includes - Project Overview & Purpose and Scope of this Specification.
