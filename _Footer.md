@@ -1,4 +1,14 @@
 PSI - Project Management System
+### Week6
+* Some sketches about: Project Member view and Admin features were added.
+* Use case tables were added.
+* Blerim Hasa did Use Cases PMS 01 - PMS 04.
+* Erisa Halipaj did Use Cases PMS 05 - PMS 08.
+* Erta Subashi did Use Cases PMS 09 - PMS 12.
+* Kevin Aliko did Use Cases PMS 13 - PMS 16.
+* I did Use Cases PMS 17 - PMS 20.
+* Marikela Gjiriti did Use Cases PMS 21 - PMS 24.
+
 ### Week5
 * Requirements Specification were completed.
 * Blerim Hasa and Erisa Halipaj did 3.2 and 3.3 Non-Functional Requirements and Domain requirements.
