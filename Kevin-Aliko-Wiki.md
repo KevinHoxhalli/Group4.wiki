@@ -1,5 +1,11 @@
 PSI Project Management System
 
+## Week 6
+***
+
+1. Added 2 new functional requirements and revised some existing ones.
+2. Worked on use cases 13-16.
+
 ## Week 5
 ***
 
