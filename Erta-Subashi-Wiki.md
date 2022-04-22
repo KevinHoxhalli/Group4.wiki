@@ -3,11 +3,9 @@ PSI Project Management System
 ## **-Week 6**
 
 1.This week I worked with the use cases that I was assigned:
+
 2.Worked on four use cases that.
-3.PMS_9 
-  PMS_10 
-  PMS_11 
-  PMS_12 
+3.PMS_9 ;   PMS_10 ; PMS_11 ; PMS_12 
 4.Also our group drew some sketches for simple user and admin.
 
 
