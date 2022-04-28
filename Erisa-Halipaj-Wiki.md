@@ -33,7 +33,7 @@
 3. Draw some sketches for user and admin.
  
 ## Week 7 
-1. I worked on activity diagrams.
- 2.Update some things about our project.
- 3.Reorder some sketches in order to be more functional.
- 4. Upload everything on GitHub.
+*  I worked on activity diagrams.
+* Update some things about our project.
+* Reorder some sketches in order to be more functional.
+*  Upload everything on GitHub.
