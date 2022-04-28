@@ -1,3 +1,9 @@
+# Week 7
+* During this week I worked with the State Diagrams.
+* I decided to make two State Diagrams for the application : AdminStateDiagram and UserStateDiagram.
+* The user can be a team leader or team member, so I decided to split the state diagram into two parts respectively.
+* I only finished the team leader's part of the diagram.
+
 # Week 6
 * During this week I worked with the part of the use cases that I was assigned , respectively : 
 1. PMS_21 – Announcement Comment 
