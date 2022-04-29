@@ -1,3 +1,9 @@
+# Week 7 
+* This week I worked in Sequence Diagrams.
+* I did Admin Sequence Diagram, Project Leader Diagram and Project Member Diagram.
+* Did some changes on the sketches.
+* Upload everything in GitHub.
+
 # Week 6
 * This week I did some changes and corrections to the non-functional requirements.
 * I did 4 Used Cases as I was assigned by the leader.
