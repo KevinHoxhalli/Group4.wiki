@@ -1,4 +1,13 @@
 PSI - Project Management System
+### Week7
+* We worked with behavioural diagrams.
+* Blerim Hasa did Sequence Diagrams.
+* Erisa Halipaj did Activity Diagrams.
+* Erta Subashi did Collaboration Diagrams.
+* Kevin Aliko did Class Diagrams.
+* I did Use Cases Diagrams.
+* Marikela Gjiriti did State Diagrams.
+
 ### Week6
 * Some sketches about: Project Member view and Admin features were added.
 * Use case tables were added.
