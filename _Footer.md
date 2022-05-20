@@ -1,6 +1,9 @@
 PSI - Project Management System
+### Week8
+* We did some reviews on Diagrams.
+
 ### Week7
-* We worked with behavioural diagrams.
+* We worked with behavioral diagrams.
 * Blerim Hasa did Sequence Diagrams.
 * Erisa Halipaj did Activity Diagrams.
 * Erta Subashi did Collaboration Diagrams.
