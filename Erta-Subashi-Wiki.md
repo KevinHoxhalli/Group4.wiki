@@ -1,5 +1,14 @@
 PSI Project Management System
 
+## **-Week 7**
+
+1. I worked on collaboration diagram.
+2. I also updated and fixed some requirements about the project.
+3. On the collaboration diagrams, I  did admin collaboration diagram, 
+   user admin collaboration diagram, PSI admin collaboration diagram.
+4. Upload everything in GitHub!
+
+
 ## **-Week 6**
 
 1.This week I worked with the use cases that I was assigned:
@@ -9,7 +18,6 @@ PSI Project Management System
 3.PMS_9 ;   PMS_10 ; PMS_11 ; PMS_12 
 
 4.Also our group drew some sketches for simple user and admin.
-
 
 
 ## -Week 5
