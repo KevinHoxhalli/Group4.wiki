@@ -1,3 +1,13 @@
+# Week 10 
+* This week I did another sequence diagram.
+* I did Task Sequence diagram.
+* Uploaded everything in GitHub.
+* Discuss with the team how to divide the workload, addressing the code.
+
+
+# Week 8
+* Did some reviews on Diagrams.
+
 # Week 7 
 * This week I worked in Sequence Diagrams.
 * I did Admin Sequence Diagram, Project Leader Diagram and Project Member Diagram.
