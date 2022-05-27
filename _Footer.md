@@ -1,4 +1,15 @@
 PSI - Project Management System
+### Week11
+* Started working with code.
+
+### Week10
+* Blerim Hasa added some Sequence Diagrams.
+* Erisa Halipaj did Object Diagram.
+* Erta Subashi worked with Collaboration Diagram.
+* Kevin Aliko did Database schema.
+* I did Data Flow Diagrams.
+* Marikela Gjiriti did ERD.
+
 ### Week8
 * We did some reviews on Diagrams.
 
