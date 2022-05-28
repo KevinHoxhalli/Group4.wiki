@@ -1,3 +1,17 @@
+# Week 11
+* Now that we have finished with the Diagrams and Documentation of the Project we decided to start with the code.
+* Me and Erta will work with the FrontEnd of the project.
+
+# Week 10
+* During this week I worked with ERDiagram of the project.
+
+# Week 9
+* Midterms Week
+
+# Week 8
+* During this week I checked the State Diagrams again.
+* I split the UserStateDiagram in TeamLeaderStateDiagram and TeamMemberStateDiagram.
+
 # Week 7
 * During this week I worked with the State Diagrams.
 * I decided to make two State Diagrams for the application : AdminStateDiagram and UserStateDiagram.
