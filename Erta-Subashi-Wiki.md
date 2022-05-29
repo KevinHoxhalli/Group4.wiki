@@ -2,8 +2,8 @@ PSI Project Management System
 
 ## **-Week 11**
 
-1.Started working with code.
-2.Me and Marikela will work with the FrontEnd of the project.
+1. Started working with code.
+2. Me and Marikela will work with the FrontEnd of the project.
 
 ## **-Week 10**
 
