@@ -7,9 +7,9 @@ PSI Project Management System
 
 ## **-Week 10**
 
-1.Worked with Collaboration Diagram.
-2.Uploaded everything in GitHub.
-3.Discussed with the team about the workload & addressing the code.
+1. Worked with Collaboration Diagram.
+2. Uploaded everything in GitHub.
+3. Discussed with the team about the workload & addressing the code.
 
 ## **-Week 8**
 
