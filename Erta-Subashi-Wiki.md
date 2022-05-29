@@ -1,11 +1,28 @@
 PSI Project Management System
 
+## **-Week 11**
+
+1.Started working with code.
+2.Me and Marikela will work with the FrontEnd of the project.
+
+## **-Week 10**
+
+1.Worked with Collaboration Diagram.
+2.Uploaded everything in GitHub.
+3.Discussed with the team about the workload & addressing the code.
+
+## **-Week 8**
+
+1.This week I checked the Collaboration Diagram again.
+2.Also I checked the admin collaboration diagram, 
+   user collaboration diagram, PSI collaboration diagram for some fixes.
+
 ## **-Week 7**
 
 1. I worked on collaboration diagram.
 2. I also updated and fixed some requirements about the project.
 3. On the collaboration diagrams, I  did admin collaboration diagram, 
-   user admin collaboration diagram, PSI admin collaboration diagram.
+   user collaboration diagram, PSI collaboration diagram.
 4. Upload everything in GitHub!
 
 
