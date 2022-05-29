@@ -13,7 +13,7 @@ PSI Project Management System
 
 ## **-Week 8**
 
-1.This week I checked the Collaboration Diagram again.
+1. This week I checked the Collaboration Diagram again.
 2. Also I checked the admin collaboration diagram, 
    user collaboration diagram, PSI collaboration diagram for some fixes.
 
