@@ -1,3 +1,8 @@
+# Week 11
+* This week I worked in frontend (admin page)
+* I also did another sequence diagram.
+* Refresh some of the old requirements that I have done.
+
 # Week 10 
 * This week I did another sequence diagram.
 * I did Task Sequence diagram.
