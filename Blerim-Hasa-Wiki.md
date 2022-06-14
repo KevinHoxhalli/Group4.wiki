@@ -4,6 +4,8 @@
 * Uploaded everything in GitHub.
 * Discuss with the team how to divide the workload, addressing the code.
 
+# Week 9
+* Midterm week
 
 # Week 8
 * Did some reviews on Diagrams.
