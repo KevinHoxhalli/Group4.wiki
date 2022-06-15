@@ -1,5 +1,9 @@
+## Week 9
+* Did object diagram.
 
 
+## Week 8
+* Reviews on diagrams.
 
  
 ## Week 7 
