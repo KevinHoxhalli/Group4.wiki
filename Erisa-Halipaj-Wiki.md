@@ -1,5 +1,23 @@
-## Week 9
+## Week 12
+* Worked on presentation.
+* Worked on the code.
+* Did a last meeting with the group.
+ 
+
+## Week 11
+* Start working with code.
+* Worked on frontend of the main page.
+* Uploaded some other activity diagrams related to some changes we did.
+* Uploaded everything on GitHub.
+
+
+## Week 10
 * Did object diagram.
+* Uploaded the diagram on GitHub.
+* Discuss with the team about the division of the work , addressing the code.
+
+## Week 9
+* Midterm week.
 
 
 ## Week 8
