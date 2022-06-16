@@ -1,3 +1,8 @@
+## Week 13 
+* uploaded object diagram with some changes 
+* I did project management diagram, table, and the graph representation.
+* Rechecked the presentation. 
+ 
 ## Week 12
 * Worked on presentation.
 * Worked on the code.
