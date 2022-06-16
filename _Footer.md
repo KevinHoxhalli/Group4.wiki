@@ -1,8 +1,8 @@
 PSI - Project Management System
 ### Week11
 * Started working with code.
-* Frontend: Erta Subashi, Marikela Gjiriti.
-* Backend: Blerim Hasa, Erisa Halipaj, Kevin Hoxhalli, Kevin Aliko.
+* Frontend: Marikela Gjiriti, Blerim Hasa, Erisa Halipaj.
+* Backend: Kevin Aliko, Kevin Hoxhalli.
 
 ### Week10
 * Blerim Hasa added some Sequence Diagrams.
