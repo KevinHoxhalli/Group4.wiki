@@ -1,5 +1,11 @@
+# Week 12
+* This week I did 4 collaboration diagrams.
+* Finished the frontend
+* I also helped the team with the backend.
+* Did the last meeting with the group.
+
 # Week 11
-* This week I worked in frontend (admin page)
+* This week I worked in frontend (member page)
 * I also did another sequence diagram.
 * Refresh some of the old requirements that I have done.
 
