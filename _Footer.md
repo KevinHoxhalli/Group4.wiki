@@ -1,4 +1,14 @@
 PSI - Project Management System
+### Week13
+* Adding functionalities to code.
+* Review on Documentation.
+
+### Week12
+* Markiela Gjiriti did the Main Page.
+* Blerim Hasa and Erisa Halipaj did the Member page.
+* Kevin Aliko and I created some models and controllers.
+* Review on some of diagrams.
+
 ### Week11
 * Started working with code.
 * Frontend: Marikela Gjiriti, Blerim Hasa, Erisa Halipaj.
