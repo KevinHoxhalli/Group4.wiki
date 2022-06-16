@@ -1,6 +1,18 @@
+# Week 13
+* I finished the code part.
+* I did the Entity Relationship Diagram based on the DB Schema.
+* I did the requirements document with all the requirements, user scenarios, use cases, and the diagrams.
+
+# Week 12
+* During this week I worked with the main page of the project.
+* I also rechecked the State Diagrams to add some features for the final diagram.
+* I did Use Cases PMS 09 - PMS 12.
+* Did the last meeting with the group.
+
 # Week 11
 * Now that we have finished with the Diagrams and Documentation of the Project we decided to start with the code.
-* Me and Erta will work with the FrontEnd of the project.
+* I will work with the FrontEnd of the project.
+* Start working with the code.
 
 # Week 10
 * During this week I worked with ERDiagram of the project.
