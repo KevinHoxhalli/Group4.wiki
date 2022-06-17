@@ -1,5 +1,41 @@
 PSI Project Management System
 
+## Week 12
+***
+
+1. Worked on the admin page.
+2. Made some changes to the task feature for the system.
+3. Updated class diagram.
+
+## Week 11
+***
+
+1. Worked on the settings part for the user.
+2. Added posts to system.
+3. Added the option to create tasks.
+
+## Week 10
+***
+
+1. Worked on the user hub ui.
+2. Added the routing, controllers and authentication guards for users.
+
+## Week 9
+***
+Midterm week
+
+## Week 8
+***
+
+1. Added db schema.
+2. Worked on the login page and the sign up page.
+
+## Week 7
+***
+
+1. Started working on the code.
+2. Added class diagrams.
+
 ## Week 6
 ***
 
