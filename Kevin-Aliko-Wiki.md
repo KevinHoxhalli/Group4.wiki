@@ -3,7 +3,7 @@ PSI Project Management System
 ## Week 12
 ***
 
-1. Worked on the admin page.
+1. Worked on the admin page..
 2. Made some changes to the task feature for the system.
 3. Updated class diagram.
 
