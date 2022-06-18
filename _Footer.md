@@ -2,6 +2,12 @@ PSI - Project Management System
 ### Week13
 * Adding functionalities to code.
 * Review on Documentation.
+* Blerim Hasa did collaboration diagrams.
+* Erisa Halipaj did project management diagrams and presentation.
+* Erta Subashi submitted reports.
+* Kevin Aliko updated class diagram, fixed some issue in task feature in code and admin view.
+* Marikela Gjiriti finished landing page, erd and did some reviews and changes on documentation.
+* I did Component diagram, Deployment diagram and Swimlane Diagrams. Helped with code and documentation.
 
 ### Week12
 * Markiela Gjiriti did the Main Page.
